@@ -113,6 +113,24 @@ A calorie tracker I started as a student to prepare for judo competitions. Frien
 <sub><b>Java · Android · Material 3 · Gson</b> · 650+ commits</sub>
 <br><br>
 
+<h3><img src="assets/justfall-icon.png" width="28" align="center" alt=""> JustFall – Arcade Game</h3>
+<img src="https://img.shields.io/badge/Google_Play-coming_soon-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Coming soon to Google Play">
+<img src="https://img.shields.io/badge/source-private-lightgrey?style=flat-square&logo=github" alt="Source code is private">
+<br><br>
+A falling-ball arcade game I first built 6 years ago. Steer the ball through the gaps between rising walls; they speed up as you go, and touching the spikes at the top ends the run. I recently reopened it, upgraded it to current Android, redrew the art and rebuilt the game feel from the ground up.
+<br><br>
+<p align="center">
+<img src="assets/justfall-banner.jpg" width="95%" alt="JustFall banner: the scared red ball falling between brick walls">
+</p>
+<p align="center">
+<img src="assets/justfall-home.jpg" width="31%" alt="JustFall home screen: three face balls on a lamp-lit brick wall, the play button and a mist band">
+<img src="assets/justfall-end.jpg" width="31%" alt="JustFall end screen with a new-record plaque, earned coins and a revive button">
+</p>
+<sub>Tap or tilt (accelerometer) controls · 18 wall levels · 27 collectible balls from a mystery spin · 8 worlds to unlock · particles, near-miss sparks and an exit "rewind" · fully offline, progress saved on the phone</sub>
+<br>
+<sub><b>Java · Android · Gson</b> · 260+ commits</sub>
+<br><br>
+
 <table>
 <tr>
 <td width="50%" valign="top">
