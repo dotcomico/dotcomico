@@ -49,6 +49,7 @@ told me to, but because I've read enough messy code to know the difference. -->
 ### [Dotmarket](https://github.com/dotcomico/dotmarket) — Full-Stack Supermarket + AI Assistant
 > A full online supermarket: a customer storefront and a complete admin back office.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-0969da?style=flat-square&logo=render&logoColor=white)](https://dotmarket-web-qac8.onrender.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dotcomico/dotmarket)
 [![Client](https://img.shields.io/badge/client-React_19_+_TS-61DAFB?style=flat-square&logo=react&logoColor=black)](https://github.com/dotcomico/dotmarket-client)
 [![Server](https://img.shields.io/badge/server-Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://github.com/dotcomico/dotmarket-server)
@@ -75,6 +76,7 @@ told me to, but because I've read enough messy code to know the difference. -->
 - **Flask REST API** — layered routes → services → models, JWT auth + role-based access
 - **AI chat assistant** — a FastAPI service runs an LLM (local Ollama) that calls an **MCP server** to answer with real product data
 - Runs as a 6-service **Docker Compose** stack behind an nginx reverse proxy — images published on [Docker Hub](https://hub.docker.com/u/dotcomico)
+- **[Live demo](https://dotmarket-web-qac8.onrender.com)** on Render (the first load can take about a minute while the free server wakes up; the AI chat is off in the demo)
 - Repos: [workspace](https://github.com/dotcomico/dotmarket) · [client](https://github.com/dotcomico/dotmarket-client) · [server](https://github.com/dotcomico/dotmarket-server)
 
 ---
