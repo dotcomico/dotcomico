@@ -77,7 +77,7 @@ told me to, but because I've read enough messy code to know the difference. -->
 - **AI chat assistant** — a FastAPI service runs an LLM (local Ollama) that calls an **MCP server** to answer with real product data
 - Runs as a 6-service **Docker Compose** stack behind an nginx reverse proxy — images published on [Docker Hub](https://hub.docker.com/u/dotcomico)
 - **[Live demo](https://dotmarket-web-qac8.onrender.com)** on Render (the first load can take about a minute while the free server wakes up; the AI chat is on in the demo too)
-- Repos: [workspace](https://github.com/dotcomico/dotmarket) · [client](https://github.com/dotcomico/dotmarket-client) · [server](https://github.com/dotcomico/dotmarket-server)
+- Repos: [workspace](https://github.com/dotcomico/dotmarket) · [client](https://github.com/dotcomico/dotmarket-client) · [server](https://github.com/dotcomico/dotmarket-server) · [AI server](https://github.com/dotcomico/dotmarket-ai-server) · [MCP server](https://github.com/dotcomico/dotmarket-mcp-server)
 
 ---
 
