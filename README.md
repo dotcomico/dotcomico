@@ -63,8 +63,8 @@ told me to, but because I've read enough messy code to know the difference. -->
 
 <table>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/dotcomico/dotmarket/main/media/screenshots/hero-storefront.png" width="100%" alt="Dotmarket storefront home page with a hero banner, category tiles, new arrivals with quantity steppers and the AI chat button"></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/dotcomico/dotmarket/main/media/screenshots/admin-dashboard.png" width="100%" alt="Dotmarket admin dashboard with revenue, orders, low-stock alerts and a recent orders table"></td>
+<td width="50%"><img src="assets/dotmarket-home.png" width="100%" alt="Dotmarket storefront home page with a hero banner, category tiles, new arrivals with quick-add buttons and the AI chat button"></td>
+<td width="50%"><img src="assets/dotmarket-admin.png" width="100%" alt="Dotmarket admin dashboard with revenue, orders, low-stock alerts and a recent orders table"></td>
 </tr>
 <tr>
 <td align="center"><sub><b>Storefront</b> — home page</sub></td>
@@ -76,8 +76,8 @@ told me to, but because I've read enough messy code to know the difference. -->
 - **Flask REST API** — layered routes → services → models, JWT auth + role-based access
 - **AI chat assistant** — a FastAPI service runs an LLM (local Ollama) that calls an **MCP server** to answer with real product data
 - Runs as a 6-service **Docker Compose** stack behind an nginx reverse proxy — images published on [Docker Hub](https://hub.docker.com/u/dotcomico)
-- **[Live demo](https://dotmarket-web-qac8.onrender.com)** on Render (the first load can take about a minute while the free server wakes up; the AI chat is off in the demo)
-- Repos: [workspace](https://github.com/dotcomico/dotmarket) · [client](https://github.com/dotcomico/dotmarket-client) · [server](https://github.com/dotcomico/dotmarket-server)
+- **[Live demo](https://dotmarket-web-qac8.onrender.com)** on Render (the first load can take about a minute while the free server wakes up; the AI chat is on in the demo too)
+- Repos: [workspace](https://github.com/dotcomico/dotmarket) · [client](https://github.com/dotcomico/dotmarket-client) · [server](https://github.com/dotcomico/dotmarket-server) · [AI server](https://github.com/dotcomico/dotmarket-ai-server) · [MCP server](https://github.com/dotcomico/dotmarket-mcp-server)
 
 ---
 
