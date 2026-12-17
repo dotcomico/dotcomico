@@ -63,7 +63,7 @@ told me to, but because I've read enough messy code to know the difference. -->
 
 <table>
 <tr>
-<td width="50%"><img src="assets/dotmarket-home.png" width="100%" alt="Dotmarket storefront home page with a hero banner, category tiles, new arrivals with quantity steppers and the AI chat button"></td>
+<td width="50%"><img src="assets/dotmarket-home.png" width="100%" alt="Dotmarket storefront home page with a hero banner, category tiles, new arrivals with quick-add buttons and the AI chat button"></td>
 <td width="50%"><img src="assets/dotmarket-admin.png" width="100%" alt="Dotmarket admin dashboard with revenue, orders, low-stock alerts and a recent orders table"></td>
 </tr>
 <tr>
