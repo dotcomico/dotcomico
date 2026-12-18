@@ -57,7 +57,7 @@ told me to, but because I've read enough messy code to know the difference. -->
 [![Docker Hub](https://img.shields.io/badge/Docker_Hub-4_images-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/u/dotcomico)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dotcomico/dotmarket/main/media/screenshots/ai-chat.gif" width="720" alt="Opening the Dotmarket AI Chat panel, asking “Any cookies under $5?” and getting two real cookies from the catalog with prices and stock, then asking “Which one is cheaper?” and getting an answer based on the earlier conversation">
+  <img src="assets/dotmarket-chat.gif" width="720" alt="Opening the Dotmarket AI Chat panel, asking “Any cookies under $5?”, getting a short reply with two cookie product cards from the catalog, and adding one to the cart">
   <br><sub><b>AI shopping assistant</b> — answers come from the live catalog through MCP tools, not from the model's memory</sub>
 </p>
 
@@ -74,7 +74,7 @@ told me to, but because I've read enough messy code to know the difference. -->
 
 - **React 19 + TypeScript** frontend (Vite, Zustand, React Router 7)
 - **Flask REST API** — layered routes → services → models, JWT auth + role-based access
-- **AI chat assistant** — a FastAPI service runs an LLM (local Ollama) that calls an **MCP server** to answer with real product data
+- **AI chat assistant** — a FastAPI service runs an LLM (local Ollama) that calls an **MCP server** to answer with real product data, shown as product cards
 - Runs as a 6-service **Docker Compose** stack behind an nginx reverse proxy — images published on [Docker Hub](https://hub.docker.com/u/dotcomico)
 - **[Live demo](https://dotmarket-web-qac8.onrender.com)** on Render (the first load can take about a minute while the free server wakes up; the AI chat is on in the demo too)
 - Repos: [workspace](https://github.com/dotcomico/dotmarket) · [client](https://github.com/dotcomico/dotmarket-client) · [server](https://github.com/dotcomico/dotmarket-server) · [AI server](https://github.com/dotcomico/dotmarket-ai-server) · [MCP server](https://github.com/dotcomico/dotmarket-mcp-server)
